@@ -76,6 +76,5 @@ git add -A && git commit -m "Restructure site" && git push origin main
 
 The first version of this site was a single-column warm-toned page describing Argho as a master's
 student working on BEV perception. It has since been reorganised after the M.Sc. (Chongqing
-University, 2026), the move to algorithm engineering at Beijing Lingyu Intelligent Technology, and the
-move to doctoral study at the Department of Automation, Tsinghua University. A detailed doctoral research
+University, 2026), the move to algorithm engineering at Beijing Lingyu Intelligent Technology. A detailed doctoral research
 plan was deliberately left off the public site.
